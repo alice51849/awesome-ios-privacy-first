@@ -55,6 +55,7 @@ A curated list of iPhone and iPad apps that **keep your data on your device** â€
 
 - [Signal](https://apps.apple.com/app/id874139669) - Private messenger, end-to-end encrypted.
 - [Proton Pass](https://apps.apple.com/app/id6443490629) - Privacy-focused password manager.
+- [vDNS](https://vdns.one/) - On-device encrypted DNS-over-HTTPS (RFC 8484) across Wi-Fi and 5G/LTE with zero remote VPN servers, no account, and zero logging; pay-once ($1.99).
 
 ## Notes
 
